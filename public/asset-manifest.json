@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/static/css/main.5927c558.css",
+    "main.js": "/static/js/main.e1c65a72.js",
+    "static/js/453.2ff414eb.chunk.js": "/static/js/453.2ff414eb.chunk.js",
+    "static/media/ronaldo_card_1776428159153.png": "/static/media/ronaldo_card_1776428159153.3615f0e84f1865f6e9e0.png",
+    "static/media/mbappe_card_1776428326611.png": "/static/media/mbappe_card_1776428326611.6425ba60e5b63650a4f2.png",
+    "static/media/messi_card_1776428043060.png": "/static/media/messi_card_1776428043060.016a16e7a9d9c7f6aaa5.png",
+    "static/media/haaland_card_1776428359031.png": "/static/media/haaland_card_1776428359031.27f90448a10321b5928e.png",
+    "index.html": "/index.html",
+    "main.5927c558.css.map": "/static/css/main.5927c558.css.map",
+    "main.e1c65a72.js.map": "/static/js/main.e1c65a72.js.map",
+    "453.2ff414eb.chunk.js.map": "/static/js/453.2ff414eb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5927c558.css",
+    "static/js/main.e1c65a72.js"
+  ]
+}
